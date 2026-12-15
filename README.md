@@ -152,6 +152,8 @@ AM therefore treats samples as objects whose state evolves through the operation
 
 For a scientist, the protocol remains readable as a sequence of experimental tasks. Underneath the interface, its operations and parameters have explicit identities and can be processed by the calculation engine.
 
+<img width="1916" height="1080" alt="Capture d’écran du 2026-12-15 23-40-16" src="https://github.com/user-attachments/assets/9912a20b-2153-4b43-9451-d69aab75e69a" />
+
 ### How much can be formalized?
 
 There are limits to how precisely experimental procedures can be described in advance.
