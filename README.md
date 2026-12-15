@@ -196,6 +196,12 @@ AM also distinguishes between values entered by an operator, calculated by the s
 
 The intention is to capture as much of the experimental context as possible during the work itself, reducing the amount of documentation researchers have to reconstruct afterwards.
 
+This also has implications for scientific integrity and how research is managed over time. Recent automated audits of Alzheimer's literature have shown how easily images, samples and graphs can be recycled across papers, sometimes rotated, recolored or attributed to different subjects and drugs, without peer review catching it, leaving downstream drug trials built on flawed or retracted work. 
+
+Part of the reason this happens is that published figures and claims are routinely detached from the raw measurements, samples and procedures that produced them. By keeping datasets, analyses and reports explicitly linked to immutable preparation snapshots, sample identities, protocol revisions and instrument run journals, AM makes provenance part of the research record itself rather than something reconstructed after the fact. 
+
+Software cannot prevent every form of fabrication at the bench, but when figures and analyses are generated from traceable, structured objects instead of standalone files, accidental mix-ups and silent reuse become much harder to hide, automated integrity checks can happen before publication rather than years later, and any retracted or compromised dataset can be traced across the work that depends on it.
+
 ## The AM workspace
 
 AM is a local application with a browser interface. A workspace, which I call a laboratory, contains the scientific objects and files used by a research group or an individual researcher.
