@@ -4,11 +4,9 @@
 
 Design, characterize and develop biological systems.
 
-
 https://github.com/user-attachments/assets/d8ec07a6-b8bb-442c-9636-e4151d9c3ddf
 
-
-> The main window showing the home, the formulation builder, the graph of linked objects and the AI agent.
+> This walkthrough follows a BSA colloidal stability study in Assembly of Methods (AM). Starting from project setup, it shows how laboratory stocks are composed into formulations, linked to protein sequences and 3D structures, structured into modular protocols, compiled directly to PyLabRobot for liquid-handling simulation, and carried through to response-surface analysis with full provenance across every object.
 
 AM is a software project I've been working on to bring the different parts of experimental biotechnology into a single workspace. It takes inspiration from integrated development environments used in programming, where files, tools, dependencies and execution are accessible from the same place. AM stands for Assembly of Methods. The name reflects the basic idea that scientific methods, resources, calculations and instrument adapters should be composable, instead of every new workflow being rebuilt as a separate software project
 
