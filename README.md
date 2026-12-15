@@ -4,7 +4,9 @@
 
 Design, characterize and develop biological systems.
 
-![Assembly of Methods presentation video](assets/screenshots/am-presentation.mp4)
+
+https://github.com/user-attachments/assets/d8ec07a6-b8bb-442c-9636-e4151d9c3ddf
+
 
 > The main window showing the home, the formulation builder, the graph of linked objects and the AI agent.
 
