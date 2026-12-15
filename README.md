@@ -2,8 +2,6 @@
 
 **An integrated workspace for biotech development.**
 
-Design, characterize and develop biological systems.
-
 https://github.com/user-attachments/assets/d8ec07a6-b8bb-442c-9636-e4151d9c3ddf
 
 > This walkthrough follows a BSA colloidal stability study in Assembly of Methods (AM). Starting from project setup, it shows how laboratory stocks are composed into formulations, linked to protein sequences and 3D structures, structured into modular protocols, compiled directly to PyLabRobot for liquid-handling simulation, and carried through to response-surface analysis with full provenance across every object.
