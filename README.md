@@ -386,7 +386,7 @@ My experience developing an automated DoE workflow showed me how much time could
 
 I want to see how far that approach can be generalized, and whether the development effort itself can be reduced enough for researchers to automate processes that would otherwise remain manual.
 
-## Some screenshots
+## Some screenshots (outdated)
 
 **Data table and response-surface analysis**
 
