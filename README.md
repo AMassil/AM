@@ -104,6 +104,9 @@ The same difficulties appear when connecting experimental designs to laboratory 
 
 I would like AM to provide a common representation that these different tools can use. By keeping the experimental context in structured objects, adapters can work with information whose meaning has already been defined.
 
+![Uploading Capture d’écran du 2026-12-16 00-10-43.png…]()
+
+
 ## The limitations of current AI assistants
 
 The company where I worked invested heavily in AI, and one of the main ways scientists interacted with it was through a chatbot.
