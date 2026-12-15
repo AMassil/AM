@@ -204,6 +204,8 @@ Part of the reason this happens is that published figures and claims are routine
 
 Software cannot prevent every form of fabrication at the bench, but when figures and analyses are generated from traceable, structured objects instead of standalone files, accidental mix-ups and silent reuse become much harder to hide, automated integrity checks can happen before publication rather than years later, and any retracted or compromised dataset can be traced across the work that depends on it.
 
+<img width="1863" height="1023" alt="image" src="https://github.com/user-attachments/assets/feebd5e5-bbb3-4f12-b56c-1aabf862cf6e" />
+
 ## The AM workspace
 
 AM is a local application with a browser interface. A workspace, which I call a laboratory, contains the scientific objects and files used by a research group or an individual researcher.
@@ -289,6 +291,9 @@ PyLabRobot illustrates the potential of this approach. Its developers have alrea
 The same principle could apply to many other scientific tools.
 
 The community ecosystem is still a longer-term objective. The current project remains a prototype, and there is no public extension marketplace.
+
+<img width="1863" height="1023" alt="Capture d’écran du 2026-12-15 23-47-49" src="https://github.com/user-attachments/assets/f1c6f1af-7607-4a0e-a9a8-9357aed04e20" />
+
 
 ### Keeping control of the workspace
 
