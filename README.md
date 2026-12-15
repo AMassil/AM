@@ -4,7 +4,7 @@
 
 Design, characterize and develop biological systems.
 
-![Assembly of Methods workspace showing the project explorer, protocol composition, dependency graph and AI agent](assets/screenshots/workspace-overview.png)
+![Assembly of Methods presentation video](assets/screenshots/am-presentation.mp4)
 
 > The main window showing the home, the formulation builder, the graph of linked objects and the AI agent.
 
