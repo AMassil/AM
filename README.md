@@ -440,7 +440,7 @@ I want to see how far that approach can be generalized, and whether the developm
 
 AM is still in development, and I would be interested in hearing from research groups, biotechnology companies and laboratories that would like to try it.
 
-I am particularly interested in discussing existing experimental workflows, the software and instruments laboratories currently use, and the difficulties they encounter when connecting them.
+I am interested in discussing existing experimental workflows, the software and instruments laboratories currently use, and the difficulties they encounter when connecting them.
 
 If your laboratory would like to evaluate the prototype, discuss a possible integration or contribute to its development, feel free to get in touch.
 
