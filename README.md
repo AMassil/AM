@@ -12,6 +12,9 @@ In AM, biological entities, laboratory resources, protocols, experiments, instru
 
 The broader idea is to make experimental methods easier to describe, reuse and connect to the equipment and software already used in laboratories.
 
+<img width="1918" height="1080" alt="Capture d’écran du 2026-12-17 13-51-55" src="https://github.com/user-attachments/assets/70c51d7b-e6bf-4a23-828c-e1de22a397bf" />
+
+
 ---
 
 ## Why I started AM
